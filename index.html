@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upasana Real Estate | Premium Properties</title>
+    <meta name="description" content="Find your dream property with Upasana Real Estate. Trusted experts in buying, selling, and investing in premium properties.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="glass-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <!-- Expecting the user to save their uploaded image as logo.jpg in the same directory -->
+                <img src="logo.jpg" alt="Upasana Real Estate" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="logo-text" style="display:none;">UPASANA <small>real estates</small></span>
+            </a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#ai-match">AI Match</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:9534236704" class="btn btn-outline"><i class="fas fa-phone-alt"></i> 9534236704</a>
+            </div>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="assets/hero_villa.png" alt="Luxury Villa" class="bg-image">
+            <div class="overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="animate-up">Find Your Dream Property With Confidence</h1>
+            <p class="animate-up delay-1">Trusted Real Estate Experts Helping You Buy, Sell & Invest in Premium Properties.</p>
+            <div class="hero-buttons animate-up delay-2">
+                <a href="#properties" class="btn btn-primary">Explore Properties</a>
+                <a href="#contact" class="btn btn-secondary glass-btn">Book Free Consultation</a>
+            </div>
+            
+            <div class="hero-stats animate-up delay-3">
+                <div class="stat-item glass-card">
+                    <h3 class="counter" data-target="500">0</h3><span>+</span>
+                    <p>Properties Sold</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <h3 class="counter" data-target="1200">0</h3><span>+</span>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <h3>₹<span class="counter" data-target="500">0</span> Cr+</h3>
+                    <p>Transactions</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <h3 class="counter" data-target="15">0</h3><span>+</span>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Smart Property Match™ (AI Preview) -->
+    <section id="ai-match" class="ai-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Smart Property Match™</h2>
+                <p>Let our advanced AI find the perfect property tailored to your lifestyle and budget.</p>
+            </div>
+            
+            <div class="ai-container glass-panel">
+                <form id="ai-form" class="ai-controls">
+                    <div class="form-group">
+                        <label><i class="fas fa-wallet"></i> Budget</label>
+                        <select id="ai-budget">
+                            <option value="50L-1Cr">₹50 Lakhs - ₹1 Crore</option>
+                            <option value="1Cr-5Cr">₹1 Crore - ₹5 Crores</option>
+                            <option value="5Cr+">₹5 Crores +</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                        <select id="ai-location">
+                            <option value="south">South Zone (Premium)</option>
+                            <option value="north">North Zone (Upcoming)</option>
+                            <option value="central">Central (Business Hub)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-home"></i> Property Type</label>
+                        <select id="ai-type">
+                            <option value="villa">Luxury Villa</option>
+                            <option value="apartment">Premium Apartment</option>
+                            <option value="penthouse">Penthouse</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block ai-btn">
+                        <i class="fas fa-magic"></i> Find My Match
+                    </button>
+                </form>
+                
+                <div class="ai-results-area">
+                    <div class="ai-idle">
+                        <i class="fas fa-robot"></i>
+                        <p>Select your preferences to start the AI match</p>
+                    </div>
+                    <div class="ai-loading hidden">
+                        <div class="scanner"></div>
+                        <p class="loading-text">AI is finding your perfect property...</p>
+                    </div>
+                    <div class="ai-result hidden">
+                        <!-- Result populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section id="properties" class="featured-properties">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Properties</h2>
+                <a href="#" class="view-all">View All Properties <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="property-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card glass-card">
+                    <div class="property-img">
+                        <img src="assets/property_1.png" alt="Royal Palm Villa">
+                        <span class="badge">Featured</span>
+                    </div>
+                    <div class="property-details">
+                        <h3 class="price">₹4.5 Crores</h3>
+                        <h4>Royal Palm Luxury Villa</h4>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Jubilee Hills, Premium Sector</p>
+                        <div class="amenities">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 5 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 4500 Sq.Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-block mt-1">View Details</a>
+                    </div>
+                </div>
+                <!-- Property Card 2 -->
+                <div class="property-card glass-card">
+                    <div class="property-img">
+                        <img src="assets/property_2.png" alt="Skyline Penthouse">
+                    </div>
+                    <div class="property-details">
+                        <h3 class="price">₹6.2 Crores</h3>
+                        <h4>Skyline Signature Penthouse</h4>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Cyber City Hub</p>
+                        <div class="amenities">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 6 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 6200 Sq.Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-block mt-1">View Details</a>
+                    </div>
+                </div>
+                <!-- Property Card 3 -->
+                <div class="property-card glass-card">
+                    <div class="property-img">
+                        <img src="assets/property_3.png" alt="Lakeview Apartment">
+                    </div>
+                    <div class="property-details">
+                        <h3 class="price">₹2.8 Crores</h3>
+                        <h4>Lakeview Premium Heights</h4>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Lakeside Boulevard</p>
+                        <div class="amenities">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 2400 Sq.Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-block mt-1">View Details</a>
+                    </div>
+                </div>
+                <!-- Property Card 4 -->
+                <div class="property-card glass-card">
+                    <div class="property-img">
+                        <img src="assets/property_4.png" alt="Heritage Estate">
+                    </div>
+                    <div class="property-details">
+                        <h3 class="price">₹8.5 Crores</h3>
+                        <h4>The Heritage Estate</h4>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Old City Premium Enclave</p>
+                        <div class="amenities">
+                            <span><i class="fas fa-bed"></i> 6 Beds</span>
+                            <span><i class="fas fa-bath"></i> 7 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 8000 Sq.Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-block mt-1">View Details</a>
+                    </div>
+                </div>
+                <!-- Property Card 5 -->
+                <div class="property-card glass-card">
+                    <div class="property-img">
+                        <img src="assets/property_5.png" alt="Modern Townhouse">
+                    </div>
+                    <div class="property-details">
+                        <h3 class="price">₹3.1 Crores</h3>
+                        <h4>Zenith Modern Townhouse</h4>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Tech Park Vicinity</p>
+                        <div class="amenities">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 3200 Sq.Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-block mt-1">View Details</a>
+                    </div>
+                </div>
+                <!-- Property Card 6 -->
+                <div class="property-card glass-card">
+                    <div class="property-img">
+                        <img src="assets/property_6.png" alt="Eco Garden Villa">
+                    </div>
+                    <div class="property-details">
+                        <h3 class="price">₹5.0 Crores</h3>
+                        <h4>Eco Garden Luxury Retreat</h4>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Greenfield District</p>
+                        <div class="amenities">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 5 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 5500 Sq.Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-block mt-1">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Location Map -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Interactive Property Heat Map</h2>
+                <p>Explore premium locations, investment scores, and nearby facilities.</p>
+            </div>
+            
+            <div class="map-container glass-panel">
+                <div class="map-bg">
+                    <img src="assets/map_bg.png" alt="City Map">
+                    
+                    <!-- Hotspots -->
+                    <div class="hotspot" style="top: 30%; left: 40%;" data-location="Jubilee Hills" data-price="₹4.5 Cr" data-score="9.8/10" data-facilities="Metro, Mall, Hospital">
+                        <div class="pulse"></div>
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="hotspot" style="top: 60%; left: 70%;" data-location="Cyber City" data-price="₹3.2 Cr" data-score="9.5/10" data-facilities="IT Park, Metro, Schools">
+                        <div class="pulse"></div>
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="hotspot" style="top: 50%; left: 20%;" data-location="Lakeside Blvd" data-price="₹2.8 Cr" data-score="8.9/10" data-facilities="Parks, Retail, Dining">
+                        <div class="pulse"></div>
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    
+                    <!-- Map Popup -->
+                    <div id="map-popup" class="map-popup hidden glass-card">
+                        <h4 id="mp-title">Location Name</h4>
+                        <div class="mp-stats">
+                            <div><span>Avg. Price:</span> <strong id="mp-price">--</strong></div>
+                            <div><span>Investment Score:</span> <strong id="mp-score" class="text-gold">--</strong></div>
+                            <div><span>Facilities:</span> <span id="mp-facilities">--</span></div>
+                        </div>
+                        <button class="btn btn-sm btn-outline mt-1">View Properties Here</button>
+                        <button class="close-popup"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Virtual Property Tour Section -->
+    <section class="virtual-tour">
+        <div class="container">
+            <div class="tour-content glass-panel">
+                <div class="tour-text">
+                    <h2>Experience Properties Before You Visit</h2>
+                    <p>Immerse yourself in our ultra-realistic 360° virtual tours and video walkthroughs from the comfort of your home.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle text-gold"></i> 4K Video Walkthroughs</li>
+                        <li><i class="fas fa-check-circle text-gold"></i> Interactive 360° Gallery</li>
+                        <li><i class="fas fa-check-circle text-gold"></i> VR Headset Compatible</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary mt-2">Start Virtual Tour</a>
+                </div>
+                <div class="tour-media">
+                    <img src="assets/virtual_tour_preview.png" alt="Virtual Tour">
+                    <button class="play-btn"><i class="fas fa-play"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="services" class="why-us">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Why Choose Upasana Real Estate</h2>
+                <p>Premium services designed for a hassle-free, secure, and profitable real estate journey.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card glass-card hover-lift">
+                    <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Verified Properties</h3>
+                    <p>100% legal verification and background checks on all listed properties.</p>
+                </div>
+                <div class="service-card glass-card hover-lift">
+                    <div class="icon-box"><i class="fas fa-balance-scale"></i></div>
+                    <h3>Legal Assistance</h3>
+                    <p>End-to-end legal support for documentation and registration.</p>
+                </div>
+                <div class="service-card glass-card hover-lift">
+                    <div class="icon-box"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3>Home Loan Support</h3>
+                    <p>Tie-ups with premium banks for quick processing and best rates.</p>
+                </div>
+                <div class="service-card glass-card hover-lift">
+                    <div class="icon-box"><i class="fas fa-car"></i></div>
+                    <h3>Site Visits</h3>
+                    <p>Complimentary luxury cab service for exclusive property tours.</p>
+                </div>
+                <div class="service-card glass-card hover-lift">
+                    <div class="icon-box"><i class="fas fa-chart-line"></i></div>
+                    <h3>Investment Guidance</h3>
+                    <p>Expert consulting for maximum ROI and portfolio growth.</p>
+                </div>
+                <div class="service-card glass-card hover-lift">
+                    <div class="icon-box"><i class="fas fa-headset"></i></div>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated relationship managers available around the clock.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Calculator & Testimonials -->
+    <section class="split-section">
+        <div class="container">
+            <div class="split-grid">
+                <!-- Investment Calculator -->
+                <div class="calculator-panel glass-panel">
+                    <h3><i class="fas fa-calculator"></i> Investment Calculator</h3>
+                    <p>Estimate your monthly payments and ROI.</p>
+                    
+                    <form id="calc-form">
+                        <div class="form-group">
+                            <label>Property Price (₹)</label>
+                            <input type="range" id="calc-price" min="5000000" max="100000000" step="1000000" value="20000000">
+                            <div class="range-val" id="price-val">₹2.00 Cr</div>
+                        </div>
+                        <div class="form-group">
+                            <label>Down Payment (%)</label>
+                            <input type="range" id="calc-dp" min="10" max="50" step="5" value="20">
+                            <div class="range-val" id="dp-val">20% (₹40.0 L)</div>
+                        </div>
+                        <div class="form-group">
+                            <label>Loan Tenure (Years)</label>
+                            <input type="range" id="calc-years" min="5" max="30" step="1" value="20">
+                            <div class="range-val" id="years-val">20 Years</div>
+                        </div>
+                    </form>
+                    
+                    <div class="calc-results">
+                        <div class="result-box">
+                            <p>Estimated EMI</p>
+                            <h4 id="result-emi" class="text-gold">₹1,38,000</h4>
+                        </div>
+                        <div class="result-box">
+                            <p>Est. 5-Yr ROI</p>
+                            <h4 id="result-roi" class="text-gold">42%</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonials -->
+                <div class="testimonials-panel">
+                    <div class="section-header">
+                        <h2>Client Success</h2>
+                        <p>What our premium investors say.</p>
+                    </div>
+                    
+                    <div class="testimonial-slider glass-panel">
+                        <div class="testimonial-slide active">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="feedback">"Upasana Real Estate made buying my dream villa in Jubilee Hills seamless. Their legal team is top-notch and the AI matching saved me months of searching."</p>
+                            <div class="client-info">
+                                <img src="assets/client_1.png" alt="Rajiv Mehta">
+                                <div>
+                                    <h5>Rajiv Mehta</h5>
+                                    <span>Tech Entrepreneur</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- More slides generated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper glass-panel">
+                <div class="contact-info">
+                    <h2>Ready to find your dream property?</h2>
+                    <p>Schedule a free consultation with our luxury real estate experts today.</p>
+                    
+                    <ul class="contact-details">
+                        <li><i class="fas fa-phone-alt"></i> +91 95342 36704</li>
+                        <li><i class="fas fa-envelope"></i> premium@upasanarealestates.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 45 Luxury Boulevard, Level 15, Business Hub</li>
+                    </ul>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Property Requirement</option>
+                                <option value="buy">Looking to Buy</option>
+                                <option value="sell">Looking to Sell</option>
+                                <option value="invest">Investment Consultation</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Get Free Property Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Upasana Real Estates. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919534236704" class="fab fab-whatsapp" title="WhatsApp Us"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:9534236704" class="fab fab-call" title="Call Us"><i class="fas fa-phone-alt"></i></a>
+        <a href="#contact" class="fab fab-inquiry" title="Send Inquiry"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
